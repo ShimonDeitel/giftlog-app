@@ -1,0 +1,556 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		019CCF94A2E4C12D890971BC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6CA5B4B39080C69DD5581B44 /* Assets.xcassets */; };
+		277319A7BCBD58ADB7854B2E /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0437CACF069519FB9B09C64 /* Components.swift */; };
+		277E5AED1228161D63CA3D21 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37823E644DCED9270269A7E3 /* HomeView.swift */; };
+		2873C545F26DDE3C9667791F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11EAAAA0DF4D4D955A2114AD /* SettingsView.swift */; };
+		2FADCC3119DEDAA3B8FE3C84 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = C160760B8E7AF88FCE4B6EEF /* Models.swift */; };
+		3AAA86B252C5198E71AEE51C /* RecipientDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDA3314DA514358C82A55BE4 /* RecipientDetailView.swift */; };
+		42EBC50CA4199462790FAB06 /* GiftLogModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9BFDFECCB261009DC80A1E8 /* GiftLogModelTests.swift */; };
+		48878DFD80177D9BA562800E /* Catalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EE84A0C7981047A2C441498 /* Catalog.swift */; };
+		71042597AE822CFAB8CE26F9 /* AddGiftView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBED301A4C04545358EB27C3 /* AddGiftView.swift */; };
+		765CB606B0A7602B848EA45F /* AccountManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3E91810A84AA84014E260AA /* AccountManager.swift */; };
+		79BD1652CC94B704C755D6D2 /* EditRecipientView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2C9822A81827882153EB6F /* EditRecipientView.swift */; };
+		8AD13377A6DBB509A656E15E /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ADB4E0AEAD10F9C3EDE55C9 /* Design.swift */; };
+		8EDAA0403A7F170383C21316 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = EE39D117FBBE7A7139C38281 /* PrivacyInfo.xcprivacy */; };
+		90DF489B9BC760C80BBB7775 /* Insights.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28EC1A23D020D22672387661 /* Insights.swift */; };
+		97053D81B664619383B7D5EE /* ColorHex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 337E76678491D89CE85ACE52 /* ColorHex.swift */; };
+		9F491EAB979E8BA26E90E59B /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C4A16A01DFA6634D0CD70C8 /* Store.swift */; };
+		A0F0BC439574F5419F6BB050 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF8C212BF4B1EF427D0325C1 /* PaywallView.swift */; };
+		A5D797745BC6EC3467F35F95 /* GiftLog.storekit in Resources */ = {isa = PBXBuildFile; fileRef = B054DF2BA8A019DB13A035B4 /* GiftLog.storekit */; };
+		B3838B522B9F50F23FC7A616 /* GiftIdeas.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0AB1CA1AB206730FF3DE5BC /* GiftIdeas.swift */; };
+		CD80E3FFD0B2CEB11098E770 /* AddRecipientView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC6D7F8ADA233C855EB576C6 /* AddRecipientView.swift */; };
+		D56909978DA3FC876239A15F /* RecapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AC118B03F30D82691B3977D /* RecapView.swift */; };
+		D8FFC54E06127452D4D03D1F /* CloudSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 374496C56C27478034BAD53D /* CloudSync.swift */; };
+		E08ED9768B2CB6A9835C8BA9 /* Reminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DD5EF49B87A022A0FF7F0E8 /* Reminders.swift */; };
+		E19CBC6012F5393B1298748B /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5EC465E2E8A75F54CC4E539 /* RootView.swift */; };
+		E4F0716F9637A83EFA7FC421 /* GiftLogApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5239803271C06D53643A53E3 /* GiftLogApp.swift */; };
+		E5F0090AED3D4FEBF540F2F2 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBD7E0D08FC84C44DAD4AC49 /* OnboardingView.swift */; };
+		E5FF439A1D2275D474E98503 /* GiftLogTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BBC03585F503F1895CAA37B /* GiftLogTests.swift */; };
+		F2F9F14A832F424F646E2E68 /* gift_ideas.json in Resources */ = {isa = PBXBuildFile; fileRef = 198CE9F8311393964EA167B3 /* gift_ideas.json */; };
+		F4A0FB30B6D6242C5F5DD262 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 056BEA831E2FAA27BE9B2A8F /* AppModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1267740B282D746B7D5B1EA6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 39B9DF79AB63BA6CE30234C5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9FB2337BDA3916BE7D7EA1CA;
+			remoteInfo = GiftLog;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		056BEA831E2FAA27BE9B2A8F /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		0A2C9822A81827882153EB6F /* EditRecipientView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditRecipientView.swift; sourceTree = "<group>"; };
+		0C4A16A01DFA6634D0CD70C8 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		11EAAAA0DF4D4D955A2114AD /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		198CE9F8311393964EA167B3 /* gift_ideas.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = gift_ideas.json; sourceTree = "<group>"; };
+		1DD5EF49B87A022A0FF7F0E8 /* Reminders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reminders.swift; sourceTree = "<group>"; };
+		28EC1A23D020D22672387661 /* Insights.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Insights.swift; sourceTree = "<group>"; };
+		2BBC03585F503F1895CAA37B /* GiftLogTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GiftLogTests.swift; sourceTree = "<group>"; };
+		337E76678491D89CE85ACE52 /* ColorHex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorHex.swift; sourceTree = "<group>"; };
+		374496C56C27478034BAD53D /* CloudSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudSync.swift; sourceTree = "<group>"; };
+		37823E644DCED9270269A7E3 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		47FB9A816FADF235D2D1C2E5 /* GiftLog.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GiftLog.entitlements; sourceTree = "<group>"; };
+		4ADB4E0AEAD10F9C3EDE55C9 /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		5239803271C06D53643A53E3 /* GiftLogApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GiftLogApp.swift; sourceTree = "<group>"; };
+		5AC118B03F30D82691B3977D /* RecapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecapView.swift; sourceTree = "<group>"; };
+		6CA5B4B39080C69DD5581B44 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7EE84A0C7981047A2C441498 /* Catalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Catalog.swift; sourceTree = "<group>"; };
+		8948C43C38034375BE7EE67C /* GiftLogTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = GiftLogTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9B7C2709B3700BC03BD8C64B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A0AB1CA1AB206730FF3DE5BC /* GiftIdeas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GiftIdeas.swift; sourceTree = "<group>"; };
+		B054DF2BA8A019DB13A035B4 /* GiftLog.storekit */ = {isa = PBXFileReference; path = GiftLog.storekit; sourceTree = "<group>"; };
+		BBED301A4C04545358EB27C3 /* AddGiftView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddGiftView.swift; sourceTree = "<group>"; };
+		BF8C212BF4B1EF427D0325C1 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		C160760B8E7AF88FCE4B6EEF /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		C45716AE893795DC693A2110 /* GiftLog.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GiftLog.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC6D7F8ADA233C855EB576C6 /* AddRecipientView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddRecipientView.swift; sourceTree = "<group>"; };
+		CDA3314DA514358C82A55BE4 /* RecipientDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipientDetailView.swift; sourceTree = "<group>"; };
+		D0437CACF069519FB9B09C64 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		D3E91810A84AA84014E260AA /* AccountManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountManager.swift; sourceTree = "<group>"; };
+		D5EC465E2E8A75F54CC4E539 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		DBD7E0D08FC84C44DAD4AC49 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		EE39D117FBBE7A7139C38281 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		F9BFDFECCB261009DC80A1E8 /* GiftLogModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GiftLogModelTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		285D22F7BE0286932668CB68 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				198CE9F8311393964EA167B3 /* gift_ideas.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		5A881A6342E445C2EDA35206 /* GiftLogTests */ = {
+			isa = PBXGroup;
+			children = (
+				F9BFDFECCB261009DC80A1E8 /* GiftLogModelTests.swift */,
+				2BBC03585F503F1895CAA37B /* GiftLogTests.swift */,
+			);
+			path = GiftLogTests;
+			sourceTree = "<group>";
+		};
+		84F3E4D487BDF056D676D3E3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C45716AE893795DC693A2110 /* GiftLog.app */,
+				8948C43C38034375BE7EE67C /* GiftLogTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		979C74806E3A72A49D6B7422 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				337E76678491D89CE85ACE52 /* ColorHex.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		E14F6B5CF7B51CB5E8A035A8 /* GiftLog */ = {
+			isa = PBXGroup;
+			children = (
+				285D22F7BE0286932668CB68 /* Resources */,
+				D3E91810A84AA84014E260AA /* AccountManager.swift */,
+				BBED301A4C04545358EB27C3 /* AddGiftView.swift */,
+				CC6D7F8ADA233C855EB576C6 /* AddRecipientView.swift */,
+				056BEA831E2FAA27BE9B2A8F /* AppModel.swift */,
+				6CA5B4B39080C69DD5581B44 /* Assets.xcassets */,
+				7EE84A0C7981047A2C441498 /* Catalog.swift */,
+				374496C56C27478034BAD53D /* CloudSync.swift */,
+				D0437CACF069519FB9B09C64 /* Components.swift */,
+				4ADB4E0AEAD10F9C3EDE55C9 /* Design.swift */,
+				0A2C9822A81827882153EB6F /* EditRecipientView.swift */,
+				A0AB1CA1AB206730FF3DE5BC /* GiftIdeas.swift */,
+				47FB9A816FADF235D2D1C2E5 /* GiftLog.entitlements */,
+				5239803271C06D53643A53E3 /* GiftLogApp.swift */,
+				37823E644DCED9270269A7E3 /* HomeView.swift */,
+				9B7C2709B3700BC03BD8C64B /* Info.plist */,
+				28EC1A23D020D22672387661 /* Insights.swift */,
+				C160760B8E7AF88FCE4B6EEF /* Models.swift */,
+				DBD7E0D08FC84C44DAD4AC49 /* OnboardingView.swift */,
+				BF8C212BF4B1EF427D0325C1 /* PaywallView.swift */,
+				EE39D117FBBE7A7139C38281 /* PrivacyInfo.xcprivacy */,
+				5AC118B03F30D82691B3977D /* RecapView.swift */,
+				CDA3314DA514358C82A55BE4 /* RecipientDetailView.swift */,
+				1DD5EF49B87A022A0FF7F0E8 /* Reminders.swift */,
+				D5EC465E2E8A75F54CC4E539 /* RootView.swift */,
+				11EAAAA0DF4D4D955A2114AD /* SettingsView.swift */,
+				0C4A16A01DFA6634D0CD70C8 /* Store.swift */,
+			);
+			path = GiftLog;
+			sourceTree = "<group>";
+		};
+		E52B93BC601C222BACA5FDE9 = {
+			isa = PBXGroup;
+			children = (
+				E14F6B5CF7B51CB5E8A035A8 /* GiftLog */,
+				5A881A6342E445C2EDA35206 /* GiftLogTests */,
+				979C74806E3A72A49D6B7422 /* Shared */,
+				B054DF2BA8A019DB13A035B4 /* GiftLog.storekit */,
+				84F3E4D487BDF056D676D3E3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9FB2337BDA3916BE7D7EA1CA /* GiftLog */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9DE18839DC8DEDE47ABACC5F /* Build configuration list for PBXNativeTarget "GiftLog" */;
+			buildPhases = (
+				5A92B200D92032260F9740E6 /* Sources */,
+				3D32DB784366509BECFF008F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GiftLog;
+			packageProductDependencies = (
+			);
+			productName = GiftLog;
+			productReference = C45716AE893795DC693A2110 /* GiftLog.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B5498B15765ABE8A4F3DBD31 /* GiftLogTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6A4AB036B34AC0E47852EE9C /* Build configuration list for PBXNativeTarget "GiftLogTests" */;
+			buildPhases = (
+				93936D325EA43311A2D7FFBF /* Sources */,
+				CAF8F7E729A3E76982B77F65 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0AA6EA3518F329F330D32DF3 /* PBXTargetDependency */,
+			);
+			name = GiftLogTests;
+			packageProductDependencies = (
+			);
+			productName = GiftLogTests;
+			productReference = 8948C43C38034375BE7EE67C /* GiftLogTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		39B9DF79AB63BA6CE30234C5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					9FB2337BDA3916BE7D7EA1CA = {
+						DevelopmentTeam = W7Q885Q59C;
+						ProvisioningStyle = Automatic;
+					};
+					B5498B15765ABE8A4F3DBD31 = {
+						DevelopmentTeam = W7Q885Q59C;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 4D1978E3B5E6BFE694867DA1 /* Build configuration list for PBXProject "GiftLog" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E52B93BC601C222BACA5FDE9;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 84F3E4D487BDF056D676D3E3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9FB2337BDA3916BE7D7EA1CA /* GiftLog */,
+				B5498B15765ABE8A4F3DBD31 /* GiftLogTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3D32DB784366509BECFF008F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				019CCF94A2E4C12D890971BC /* Assets.xcassets in Resources */,
+				8EDAA0403A7F170383C21316 /* PrivacyInfo.xcprivacy in Resources */,
+				F2F9F14A832F424F646E2E68 /* gift_ideas.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CAF8F7E729A3E76982B77F65 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A5D797745BC6EC3467F35F95 /* GiftLog.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5A92B200D92032260F9740E6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				765CB606B0A7602B848EA45F /* AccountManager.swift in Sources */,
+				71042597AE822CFAB8CE26F9 /* AddGiftView.swift in Sources */,
+				CD80E3FFD0B2CEB11098E770 /* AddRecipientView.swift in Sources */,
+				F4A0FB30B6D6242C5F5DD262 /* AppModel.swift in Sources */,
+				48878DFD80177D9BA562800E /* Catalog.swift in Sources */,
+				D8FFC54E06127452D4D03D1F /* CloudSync.swift in Sources */,
+				97053D81B664619383B7D5EE /* ColorHex.swift in Sources */,
+				277319A7BCBD58ADB7854B2E /* Components.swift in Sources */,
+				8AD13377A6DBB509A656E15E /* Design.swift in Sources */,
+				79BD1652CC94B704C755D6D2 /* EditRecipientView.swift in Sources */,
+				B3838B522B9F50F23FC7A616 /* GiftIdeas.swift in Sources */,
+				E4F0716F9637A83EFA7FC421 /* GiftLogApp.swift in Sources */,
+				277E5AED1228161D63CA3D21 /* HomeView.swift in Sources */,
+				90DF489B9BC760C80BBB7775 /* Insights.swift in Sources */,
+				2FADCC3119DEDAA3B8FE3C84 /* Models.swift in Sources */,
+				E5F0090AED3D4FEBF540F2F2 /* OnboardingView.swift in Sources */,
+				A0F0BC439574F5419F6BB050 /* PaywallView.swift in Sources */,
+				D56909978DA3FC876239A15F /* RecapView.swift in Sources */,
+				3AAA86B252C5198E71AEE51C /* RecipientDetailView.swift in Sources */,
+				E08ED9768B2CB6A9835C8BA9 /* Reminders.swift in Sources */,
+				E19CBC6012F5393B1298748B /* RootView.swift in Sources */,
+				2873C545F26DDE3C9667791F /* SettingsView.swift in Sources */,
+				9F491EAB979E8BA26E90E59B /* Store.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		93936D325EA43311A2D7FFBF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				42EBC50CA4199462790FAB06 /* GiftLogModelTests.swift in Sources */,
+				E5FF439A1D2275D474E98503 /* GiftLogTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0AA6EA3518F329F330D32DF3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9FB2337BDA3916BE7D7EA1CA /* GiftLog */;
+			targetProxy = 1267740B282D746B7D5B1EA6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		37D4DF4FEC9C09B88706857E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.giftlog.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GiftLog.app/GiftLog";
+			};
+			name = Release;
+		};
+		57F36D8EEF63AF58ADB9F139 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GiftLog/GiftLog.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GiftLog/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.giftlog;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		797DD3B915377766336A1EE2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = W7Q885Q59C;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8641460C65CE920129CEE1E2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GiftLog/GiftLog.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GiftLog/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.giftlog;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		C55D561F5459F2BBC2A34107 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.giftlog.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GiftLog.app/GiftLog";
+			};
+			name = Debug;
+		};
+		E9C2EE9844C84531E91C4651 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = W7Q885Q59C;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4D1978E3B5E6BFE694867DA1 /* Build configuration list for PBXProject "GiftLog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				797DD3B915377766336A1EE2 /* Debug */,
+				E9C2EE9844C84531E91C4651 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6A4AB036B34AC0E47852EE9C /* Build configuration list for PBXNativeTarget "GiftLogTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C55D561F5459F2BBC2A34107 /* Debug */,
+				37D4DF4FEC9C09B88706857E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9DE18839DC8DEDE47ABACC5F /* Build configuration list for PBXNativeTarget "GiftLog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57F36D8EEF63AF58ADB9F139 /* Debug */,
+				8641460C65CE920129CEE1E2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 39B9DF79AB63BA6CE30234C5 /* Project object */;
+}
